@@ -1,0 +1,247 @@
+/* ==========================================================
+   RESPONSIVE RULES – desktop-first overrides
+   Breakpoints: 1199 · 991 (sidebar nav appears) · 767 · 575 · 400
+   ========================================================== */
+
+@media (max-width: 1199.98px) {
+  .brand-text small {
+    display: none;
+  }
+
+  .header-cta {
+    padding-inline: 1rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --header-h: 72px;
+  }
+
+  /* Bootstrap g-5 uses a 3rem gutter, which pushes rows past the container padding on small screens */
+  .row.g-5 {
+    --bs-gutter-x: 1.5rem;
+  }
+
+  .brand img {
+    height: 46px;
+  }
+
+  .hero-since {
+    display: none;
+  }
+
+  .split-img .float-img {
+    right: 0;
+    bottom: -1.5rem;
+    width: 42%;
+  }
+
+  .collage {
+    grid-auto-rows: clamp(110px, 24vw, 200px);
+  }
+
+  .collage .t1 {
+    grid-column: span 12;
+    grid-row: span 2;
+  }
+
+  .collage .t2,
+  .collage .t3,
+  .collage .t4,
+  .collage .t5,
+  .collage .t6,
+  .collage .t7,
+  .collage .t8,
+  .collage .t9 {
+    grid-column: span 6;
+    grid-row: span 1;
+  }
+
+  /* Tablet + phone: p1 full width, then two cards per row.
+     Every card spans 2 rows and min-height is reset so cards never spill into the next one. */
+  .proj-grid {
+    grid-auto-rows: clamp(110px, 24vw, 200px);
+  }
+
+  .proj-grid .project-card {
+    min-height: 0;
+  }
+
+  .proj-grid .p1 {
+    grid-column: span 12;
+    grid-row: span 2;
+  }
+
+  .proj-grid .p2,
+  .proj-grid .p3,
+  .proj-grid .p4,
+  .proj-grid .p5 {
+    grid-column: span 6;
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section-pad {
+    padding-block: 3.25rem;
+  }
+
+  .hero {
+    align-items: flex-end;
+  }
+
+  .hero .container {
+    padding-bottom: 5.5rem;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+  }
+
+  .hero-actions .btn-sp {
+    flex: 1 1 100%;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+
+  .split-img .float-img {
+    position: static;
+    width: 60%;
+    margin: -2rem 0 0 auto;
+    border-width: 6px;
+  }
+
+  .check-list {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-row {
+    gap: .75rem;
+  }
+
+  .detail-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-item {
+    padding-left: 3.5rem;
+  }
+
+  .timeline::before,
+  .timeline-fill {
+    left: 18px;
+  }
+
+  .tl-dot {
+    width: 37px;
+    height: 37px;
+    font-size: .9rem;
+  }
+
+  .project-card .overlay {
+    opacity: 1;
+    background: linear-gradient(0deg, rgba(8, 27, 37, .92) 0%, rgba(8, 27, 37, .65) 55%, rgba(8, 27, 37, .3) 100%);
+  }
+
+  .float-btn {
+    width: 48px;
+    height: 48px;
+    right: .75rem;
+  }
+
+  .footer-bottom {
+    text-align: center;
+  }
+
+  .footer-bottom ul {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .project-card .overlay {
+    padding: .9rem;
+  }
+
+  .project-card .tag {
+    font-size: .64rem;
+    letter-spacing: .08em;
+    color: #E3CFAA;
+  }
+
+  .project-card h3 {
+    font-size: 1.15rem;
+  }
+
+  .brand-text {
+    font-size: 1.1rem;
+  }
+
+  .brand img {
+    height: 40px;
+  }
+
+  .collage {
+    gap: .6rem;
+    grid-auto-rows: clamp(100px, 30vw, 170px);
+  }
+
+  .proj-grid {
+    gap: .6rem;
+  }
+
+  .collage .t2,
+  .collage .t3,
+  .collage .t4,
+  .collage .t5,
+  .collage .t6,
+  .collage .t7,
+  .collage .t8,
+  .collage .t9 {
+    grid-column: span 6;
+  }
+
+  .tile figcaption {
+    left: .7rem;
+    right: .7rem;
+    bottom: .65rem;
+    font-size: 1rem;
+  }
+
+  .stat-num {
+    font-size: 2rem;
+  }
+
+  .btn-sp {
+    padding-inline: 1.2rem;
+  }
+
+  .form-panel {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    --bs-gutter-x: 1.5rem;
+  }
+
+  .brand-text {
+    font-size: 1rem;
+  }
+
+  .stat-row {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .stat-label {
+    font-size: .75rem;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+}

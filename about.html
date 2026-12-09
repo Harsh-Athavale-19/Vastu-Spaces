@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Us | Vastu Spaces</title>
+    <meta
+      name="description"
+      content="Learn the story of Vastu Spaces: three generations, one vision, and a legacy of honesty in plumbing, civil works and interiors since 1975."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About Us | Vastu Spaces" />
+    <meta
+      property="og:description"
+      content="Learn the story of Vastu Spaces: three generations, one vision, and a legacy of honesty in plumbing, civil works and interiors since 1975."
+    />
+    <meta property="og:site_name" content="Vastu Spaces" />
+    <link rel="icon" type="image/png" href="images/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Libraries (local copies in /vendor so the site works offline) -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="vendor/aos/aos.css" />
+    <link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css" />
+    <!-- Our styles -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+      <div class="container">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Vastu Spaces – home"
+        >
+          <!-- LOGO: replace the two files in images/logo/ to change the logo -->
+          <img
+            class="logo-light"
+            src="images/logo/logo-mark-light.png"
+            alt=""
+            width="45"
+            height="52"
+          />
+          <img
+            class="logo-dark"
+            src="images/logo/logo-mark.png"
+            alt=""
+            width="45"
+            height="52"
+          />
+          <span class="brand-text"
+            >Vastu Spaces<small>Since 1975</small></span
+          >
+        </a>
+        <nav aria-label="Main navigation" class="d-none d-lg-block">
+          <ul class="nav-desktop">
+            <li><a class="nav-link-sp" href="index.html">Home</a></li>
+            <li>
+              <a
+                class="nav-link-sp active"
+                href="about.html"
+                aria-current="page"
+                >About Us</a
+              >
+            </li>
+            <li class="has-drop">
+              <button
+                class="nav-link-sp drop-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                Services
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              </button>
+              <ul class="drop-menu">
+                <li><a href="services.html">All Services</a></li>
+                <li>
+                  <a href="services.html#interior"
+                    >Interior Design &amp; Execution</a
+                  >
+                </li>
+                <li><a href="services.html#civil">Civil Works</a></li>
+                <li><a href="services.html#exterior">Exterior Works</a></li>
+                <li><a href="services.html#plumbing">Plumbing Works</a></li>
+                <li><a href="services.html#waterproofing">Waterproofing</a></li>
+                <li>
+                  <a href="services.html#painting">Painting &amp; Finishes</a>
+                </li>
+                <li>
+                  <a href="services.html#furniture"
+                    >Furniture &amp; Modular Solutions</a
+                  >
+                </li>
+                <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+              </ul>
+            </li>
+            <li><a class="nav-link-sp" href="projects.html">Projects</a></li>
+            <li><a class="nav-link-sp" href="process.html">Our Process</a></li>
+            <li><a class="nav-link-sp" href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <a
+          href="contact.html#enquiry"
+          class="btn-sp header-cta d-none d-lg-inline-flex"
+          >Get a Consultation</a
+        >
+        <button
+          class="nav-toggle d-lg-none"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ MOBILE OFF-CANVAS MENU ============ -->
+    <div class="nav-overlay" id="navOverlay"></div>
+    <aside
+      class="mobile-nav"
+      id="mobileNav"
+      aria-label="Mobile menu"
+      aria-hidden="true"
+    >
+      <div class="mobile-nav-top">
+        <span class="brand-text">Vastu Spaces</span>
+        <button
+          class="nav-close"
+          id="navClose"
+          type="button"
+          aria-label="Close menu"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <li>
+            <button
+              class="sub-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobileServices"
+            >
+              Services
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="sub-wrap" id="mobileServices">
+              <ul>
+                <li><a href="services.html">All Services</a></li>
+                <li>
+                  <a href="services.html#interior"
+                    >Interior Design &amp; Execution</a
+                  >
+                </li>
+                <li><a href="services.html#civil">Civil Works</a></li>
+                <li><a href="services.html#exterior">Exterior Works</a></li>
+                <li><a href="services.html#plumbing">Plumbing Works</a></li>
+                <li><a href="services.html#waterproofing">Waterproofing</a></li>
+                <li>
+                  <a href="services.html#painting">Painting &amp; Finishes</a>
+                </li>
+                <li>
+                  <a href="services.html#furniture"
+                    >Furniture &amp; Modular Solutions</a
+                  >
+                </li>
+                <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-nav-cta">
+        <a href="contact.html#enquiry" class="btn-sp btn-sp-gold"
+          >Get a Consultation</a
+        >
+      </div>
+    </aside>
+
+    <main id="main">
+      <section class="page-hero">
+        <img
+          src="images/banners/about-hero.webp"
+          alt=""
+          role="presentation"
+          width="1600"
+          height="900"
+        />
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>About Us</span>
+          </nav>
+          <h1 data-aos="fade-up">About Vastu Spaces</h1>
+          <p data-aos="fade-up" data-aos-delay="100">
+            A legacy of honesty since 1975, carried forward by a
+            growth-oriented, modern company.
+          </p>
+        </div>
+      </section>
+
+      <!-- OUR STORY -->
+      <section class="section-pad bg-ivory">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-right">
+              <span class="kicker">Our Story</span>
+              <h2>Three Generations. One Vision.</h2>
+              <p class="lead-sm mt-3">
+                What began as a plumbing business built on honesty has grown
+                over decades into a company that handles interiors, civil work,
+                plumbing, waterproofing and complete turnkey projects.
+              </p>
+              <p class="lead-sm">
+                With 50+ years of family legacy and 25 years of personal
+                experience, Vastu Spaces combines experience,
+                craftsmanship and modern solutions to create spaces that are
+                built to last.
+              </p>
+            </div>
+            <div class="col-12 col-lg-6" data-aos="fade-left">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/about/about-story.webp"
+                  alt="Elegant living room with natural materials"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OUR LEGACY (timeline from the company profile – dates must not change) -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-12 col-lg-5" data-aos="fade-up">
+              <div class="sticky-lg-top" style="top: 110px">
+                <span class="kicker">Our Legacy</span>
+                <h2>A Legacy of Honesty Since 1975.</h2>
+              </div>
+            </div>
+            <div class="col-12 col-lg-7">
+              <ol class="timeline">
+                <span class="timeline-fill"></span>
+                <li class="tl-item" data-aos="fade-up">
+                  <span class="tl-dot"
+                    ><i
+                      class="fa-solid fa-circle"
+                      style="font-size: 0.4rem"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <div class="tl-year">1975</div>
+                  <h3>Honesty Plumbing Works</h3>
+                  <p>
+                    Founded by our father, a specialist in plumbing works, with
+                    a strong focus on honesty and quality service.
+                  </p>
+                </li>
+                <li class="tl-item" data-aos="fade-up">
+                  <span class="tl-dot"
+                    ><i
+                      class="fa-solid fa-circle"
+                      style="font-size: 0.4rem"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <div class="tl-year">1985</div>
+                  <h3>HP Enterprises</h3>
+                  <p>
+                    As the business grew, our father established HP Enterprises,
+                    expanding into civil, painting, furniture, electrical and
+                    complete interior works.
+                  </p>
+                </li>
+                <li class="tl-item" data-aos="fade-up">
+                  <span class="tl-dot"
+                    ><i
+                      class="fa-solid fa-circle"
+                      style="font-size: 0.4rem"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <div class="tl-year">2002</div>
+                  <h3>A New Generation</h3>
+                  <p>
+                    The next generation joined the business, bringing new ideas
+                    and a stronger focus on commitment, quality and customer
+                    satisfaction.
+                  </p>
+                </li>
+                <li class="tl-item" data-aos="fade-up">
+                  <span class="tl-dot"
+                    ><i
+                      class="fa-solid fa-circle"
+                      style="font-size: 0.4rem"
+                      aria-hidden="true"
+                    ></i
+                  ></span>
+                  <div class="tl-year">Present</div>
+                  <h3>Vastu Spaces</h3>
+                  <p>
+                    With evolving needs and modern compliance, Vastu Spaces was established as a growth-oriented company
+                    handling larger and more diverse projects.
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISION & MISSION -->
+      <section class="section-pad bg-navy on-dark">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-12 col-md-6" data-aos="fade-up">
+              <span class="kicker">Our Vision</span>
+              <h2>Spaces built on trust.</h2>
+              <p class="lead-sm mt-3">
+                To be a name families and businesses rely on for spaces that are
+                honestly built, well finished and made to last.
+              </p>
+            </div>
+            <div
+              class="col-12 col-md-6"
+              data-aos="fade-up"
+              data-aos-delay="120"
+            >
+              <span class="kicker">Our Mission</span>
+              <h2>Quality, commitment, satisfaction.</h2>
+              <p class="lead-sm mt-3">
+                To listen carefully, plan practically and deliver quality work
+                on time, keeping customer satisfaction at the centre of every
+                project.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PHILOSOPHY -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="sec-head" data-aos="fade-up">
+            <span class="kicker">Our Philosophy</span>
+            <h2>Honesty. Quality. Timely Completion.</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="0">
+              <div class="why-item">
+                <span class="why-icon"
+                  ><i class="fa-solid fa-handshake"></i
+                ></span>
+                <div>
+                  <h3>Honesty</h3>
+                  <p>
+                    Straightforward advice, fair dealings and work we are proud
+                    to put our name to.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-12 col-md-4"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="why-item">
+                <span class="why-icon"><i class="fa-solid fa-hammer"></i></span>
+                <div>
+                  <h3>Craftsmanship</h3>
+                  <p>
+                    Skilled teams who care about the details, from foundation to
+                    finish.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-12 col-md-4"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="why-item">
+                <span class="why-icon"
+                  ><i class="fa-solid fa-lightbulb"></i
+                ></span>
+                <div>
+                  <h3>Modern solutions</h3>
+                  <p>
+                    Practical, functional and aesthetic ideas for the way people
+                    live and work today.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERTISE -->
+      <section class="section-pad bg-grey">
+        <div class="container">
+          <div class="sec-head" data-aos="fade-up">
+            <span class="kicker">Our Expertise</span>
+            <h2>From foundation to fine details.</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+              <a
+                class="service-card text-center p-4 d-block"
+                href="services.html#interior"
+                ><span class="why-icon mx-auto mb-3"
+                  ><i class="fa-solid fa-couch"></i
+                ></span>
+                <h3 class="mb-0" style="font-size: 1.3rem">Interiors</h3></a
+              >
+            </div>
+            <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+              <a
+                class="service-card text-center p-4 d-block"
+                href="services.html#civil"
+                ><span class="why-icon mx-auto mb-3"
+                  ><i class="fa-solid fa-trowel-bricks"></i
+                ></span>
+                <h3 class="mb-0" style="font-size: 1.3rem">Civil Works</h3></a
+              >
+            </div>
+            <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+              <a
+                class="service-card text-center p-4 d-block"
+                href="services.html#plumbing"
+                ><span class="why-icon mx-auto mb-3"
+                  ><i class="fa-solid fa-faucet-drip"></i
+                ></span>
+                <h3 class="mb-0" style="font-size: 1.3rem">Plumbing</h3></a
+              >
+            </div>
+            <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+              <a
+                class="service-card text-center p-4 d-block"
+                href="services.html#exterior"
+                ><span class="why-icon mx-auto mb-3"
+                  ><i class="fa-solid fa-house-chimney"></i
+                ></span>
+                <h3 class="mb-0" style="font-size: 1.3rem">
+                  Exterior Works
+                </h3></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CHOOSE US -->
+      <section class="section-pad">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-4x5">
+                <img
+                  src="images/about/about-why.webp"
+                  alt="Professional modern office interior"
+                  width="1122"
+                  height="1402"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-left">
+              <span class="kicker">Why Choose Us</span>
+              <h2>A Legacy That Builds Confidence.</h2>
+              <ul class="check-list single mt-4">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span
+                    >50+ Years of Family Legacy &amp; Trust (Since 1975)</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>25 Years of Personal Experience</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span
+                    >Specialized in Plumbing, Waterproofing, Civil &amp;
+                    Interiors</span
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Turnkey Solutions &ndash; From Start to Finish</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Quality Work with a Professional Team</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>GST Compliant Company</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FINAL CTA ================= -->
+      <section class="cta-band section-pad">
+        <img
+          src="images/banners/cta-bg.webp"
+          alt="Beautifully finished modern interior"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+        <div class="container" data-aos="fade-up">
+          <h2>Let&rsquo;s Build Beautiful Spaces Together.</h2>
+          <p>
+            Have a project in mind? Let&rsquo;s discuss how our experience and
+            expertise can help bring your vision to life.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html#enquiry" class="btn-sp btn-sp-gold"
+              >Get a Consultation <i class="fa-solid fa-arrow-right"></i></a
+            ><a href="contact.html" class="btn-sp btn-sp-ghost">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-4">
+            <a
+              class="brand mb-3"
+              href="index.html"
+              aria-label="Vastu Spaces – home"
+            >
+              <img
+                src="images/logo/logo-mark-light.png"
+                alt=""
+                width="45"
+                height="52"
+              />
+              <span class="brand-text">Vastu Spaces</span>
+            </a>
+            <p>
+              Spaces built on trust, designed for life. Interiors, civil works,
+              plumbing, waterproofing and turnkey solutions, backed by a family
+              legacy that began in 1975.
+            </p>
+            <div class="social-links text-white mt-3">
+              <!-- SOCIAL: replace the # links with real profile URLs -->
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="https://wa.me/910000000000" aria-label="WhatsApp"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="process.html">Our Process</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h4>Services</h4>
+            <ul>
+              <li>
+                <a href="services.html#interior"
+                  >Interior Design &amp; Execution</a
+                >
+              </li>
+              <li><a href="services.html#civil">Civil Works</a></li>
+              <li><a href="services.html#exterior">Exterior Works</a></li>
+              <li><a href="services.html#plumbing">Plumbing Works</a></li>
+              <li><a href="services.html#waterproofing">Waterproofing</a></li>
+              <li>
+                <a href="services.html#painting">Painting &amp; Finishes</a>
+              </li>
+              <li>
+                <a href="services.html#furniture"
+                  >Furniture &amp; Modular Solutions</a
+                >
+              </li>
+              <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-3">
+            <h4>Contact</h4>
+            <ul class="f-contact">
+              <li>
+                <i class="fa-solid fa-location-dot"></i
+                ><span>Your Address Line 1, Your Area, Your City - 000000</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i
+                ><span
+                  ><a href="tel:+910000000000">00000 00000</a>,
+                  <a href="tel:+910000000001">00000 00001</a>,
+                  <a href="tel:+910000000002">00000 00002</a></span
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i
+                ><a href="mailto:info@example.com"
+                  >info@example.com</a
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-globe"></i><span>www.example.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
+        >
+          <span
+            >&copy; <span id="year">2026</span> Vastu Spaces. All
+            rights reserved.</span
+          >
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating buttons -->
+    <a
+      class="float-btn float-wa"
+      href="https://wa.me/910000000000"
+      aria-label="Chat on WhatsApp"
+      target="_blank"
+      rel="noopener"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <button
+      class="float-btn float-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="vendor/aos/aos.js"></script>
+    <script src="vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

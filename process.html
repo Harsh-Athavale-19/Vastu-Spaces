@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our Process | Vastu Spaces</title>
+    <meta
+      name="description"
+      content="From discovery and planning to execution, quality checks and handover: the five-stage process followed by Vastu Spaces."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Our Process | Vastu Spaces"
+    />
+    <meta
+      property="og:description"
+      content="From discovery and planning to execution, quality checks and handover: the five-stage process followed by Vastu Spaces."
+    />
+    <meta property="og:site_name" content="Vastu Spaces" />
+    <link rel="icon" type="image/png" href="images/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Libraries (local copies in /vendor so the site works offline) -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="vendor/aos/aos.css" />
+    <link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css" />
+    <!-- Our styles -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+      <div class="container">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Vastu Spaces – home"
+        >
+          <!-- LOGO: replace the two files in images/logo/ to change the logo -->
+          <img
+            class="logo-light"
+            src="images/logo/logo-mark-light.png"
+            alt=""
+            width="45"
+            height="52"
+          />
+          <img
+            class="logo-dark"
+            src="images/logo/logo-mark.png"
+            alt=""
+            width="45"
+            height="52"
+          />
+          <span class="brand-text"
+            >Vastu Spaces<small>Since 1975</small></span
+          >
+        </a>
+        <nav aria-label="Main navigation" class="d-none d-lg-block">
+          <ul class="nav-desktop">
+            <li><a class="nav-link-sp" href="index.html">Home</a></li>
+            <li><a class="nav-link-sp" href="about.html">About Us</a></li>
+            <li class="has-drop">
+              <button
+                class="nav-link-sp drop-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                Services
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              </button>
+              <ul class="drop-menu">
+                <li><a href="services.html">All Services</a></li>
+                <li>
+                  <a href="services.html#interior"
+                    >Interior Design &amp; Execution</a
+                  >
+                </li>
+                <li><a href="services.html#civil">Civil Works</a></li>
+                <li><a href="services.html#exterior">Exterior Works</a></li>
+                <li><a href="services.html#plumbing">Plumbing Works</a></li>
+                <li><a href="services.html#waterproofing">Waterproofing</a></li>
+                <li>
+                  <a href="services.html#painting">Painting &amp; Finishes</a>
+                </li>
+                <li>
+                  <a href="services.html#furniture"
+                    >Furniture &amp; Modular Solutions</a
+                  >
+                </li>
+                <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+              </ul>
+            </li>
+            <li><a class="nav-link-sp" href="projects.html">Projects</a></li>
+            <li>
+              <a
+                class="nav-link-sp active"
+                href="process.html"
+                aria-current="page"
+                >Our Process</a
+              >
+            </li>
+            <li><a class="nav-link-sp" href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <a
+          href="contact.html#enquiry"
+          class="btn-sp header-cta d-none d-lg-inline-flex"
+          >Get a Consultation</a
+        >
+        <button
+          class="nav-toggle d-lg-none"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ MOBILE OFF-CANVAS MENU ============ -->
+    <div class="nav-overlay" id="navOverlay"></div>
+    <aside
+      class="mobile-nav"
+      id="mobileNav"
+      aria-label="Mobile menu"
+      aria-hidden="true"
+    >
+      <div class="mobile-nav-top">
+        <span class="brand-text">Vastu Spaces</span>
+        <button
+          class="nav-close"
+          id="navClose"
+          type="button"
+          aria-label="Close menu"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li>
+            <button
+              class="sub-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobileServices"
+            >
+              Services
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="sub-wrap" id="mobileServices">
+              <ul>
+                <li><a href="services.html">All Services</a></li>
+                <li>
+                  <a href="services.html#interior"
+                    >Interior Design &amp; Execution</a
+                  >
+                </li>
+                <li><a href="services.html#civil">Civil Works</a></li>
+                <li><a href="services.html#exterior">Exterior Works</a></li>
+                <li><a href="services.html#plumbing">Plumbing Works</a></li>
+                <li><a href="services.html#waterproofing">Waterproofing</a></li>
+                <li>
+                  <a href="services.html#painting">Painting &amp; Finishes</a>
+                </li>
+                <li>
+                  <a href="services.html#furniture"
+                    >Furniture &amp; Modular Solutions</a
+                  >
+                </li>
+                <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="process.html" class="active">Our Process</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-nav-cta">
+        <a href="contact.html#enquiry" class="btn-sp btn-sp-gold"
+          >Get a Consultation</a
+        >
+      </div>
+    </aside>
+
+    <main id="main">
+      <section class="page-hero">
+        <img
+          src="images/banners/process-hero.webp"
+          alt=""
+          role="presentation"
+          width="1600"
+          height="900"
+        />
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Our Process</span>
+          </nav>
+          <h1 data-aos="fade-up">From Concept to Completion.</h1>
+          <p data-aos="fade-up" data-aos-delay="100">
+            A clear, five-stage journey so you always know where your project
+            stands.
+          </p>
+        </div>
+      </section>
+
+      <!-- <section class="section-pad bg-navy on-dark">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-12 col-lg-5">
+              <span class="kicker">At a glance</span>
+              <h2>A Clear Journey to Your Dream Space.</h2>
+            </div>
+            <div class="col-12 col-lg-7">
+              <ol class="timeline">
+                <span class="timeline-fill"></span>
+                <li class="tl-item">
+                  <span class="tl-dot">1</span>
+                  <h3>Discovery</h3>
+                  <p>
+                    Understanding client requirements, lifestyle, preferences
+                    and budget.
+                  </p>
+                </li>
+                <li class="tl-item">
+                  <span class="tl-dot">2</span>
+                  <h3>Planning</h3>
+                  <p>
+                    Design concepts, material selection and detailed planning.
+                  </p>
+                </li>
+                <li class="tl-item">
+                  <span class="tl-dot">3</span>
+                  <h3>Execution</h3>
+                  <p>
+                    Professional teams, quality materials and regular updates.
+                  </p>
+                </li>
+                <li class="tl-item">
+                  <span class="tl-dot">4</span>
+                  <h3>Quality Checks</h3>
+                  <p>Attention to detail and quality inspection.</p>
+                </li>
+                <li class="tl-item">
+                  <span class="tl-dot">5</span>
+                  <h3>Handover</h3>
+                  <p>Project completion and final handover.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="section-pad">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-16x10">
+                <img
+                  src="images/process/process-1.webp"
+                  alt="Discovery stage image"
+                  width="1586"
+                  height="992"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <div class="approach-no">01</div>
+              <h2 class="mt-2">
+                <i
+                  class="fa-solid fa-comments text-gold me-2"
+                  style="font-size: 0.7em"
+                  aria-hidden="true"
+                ></i
+                >Discovery
+              </h2>
+              <p class="lead-sm mt-3">
+                Understanding your requirements, lifestyle, preferences and
+                budget.
+              </p>
+              <p class="lead-sm">
+                We begin by listening. Your needs, ideas and expectations help
+                shape the direction of the project.
+              </p>
+              <p class="lead-sm">
+                We also explore how you use your space, the features that matter
+                most and any practical considerations. This gives us a clear
+                understanding of what the project needs to achieve.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad bg-ivory">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6 order-lg-2" data-aos="fade-left">
+              <div class="img-box r-16x10">
+                <img
+                  src="images/process/process-2-a.webp"
+                  alt="Planning stage image"
+                  width="1586"
+                  height="992"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <div class="approach-no">02</div>
+              <h2 class="mt-2">
+                <i
+                  class="fa-solid fa-pen-ruler text-gold me-2"
+                  style="font-size: 0.7em"
+                  aria-hidden="true"
+                ></i
+                >Planning
+              </h2>
+              <p class="lead-sm mt-3">
+                Developing design concepts, selecting materials and organising
+                every project detail.
+              </p>
+              <p class="lead-sm">
+                We bring the ideas together through thoughtful layouts,
+                suitable finishes and practical design decisions.
+              </p>
+              <p class="lead-sm">
+                From material choices to the sequence of work, each element is
+                considered before execution begins. A well-defined plan helps
+                keep the project organised and aligned with your expectations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-16x10">
+                <img
+                  src="images/process/process-3.webp"
+                  alt="Execution stage image"
+                  width="1586"
+                  height="992"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <div class="approach-no">03</div>
+              <h2 class="mt-2">
+                <i
+                  class="fa-solid fa-helmet-safety text-gold me-2"
+                  style="font-size: 0.7em"
+                  aria-hidden="true"
+                ></i
+                >Execution
+              </h2>
+              <p class="lead-sm mt-3">
+                Bringing the approved plans to life with skilled teams and
+                carefully selected materials.
+              </p>
+              <p class="lead-sm">
+                Our team coordinates the work across the different stages,
+                keeping the project moving with care and attention.
+              </p>
+              <p class="lead-sm">
+                We focus on workmanship, coordination and the details that
+                matter on site. You are kept informed about progress, so you
+                have a clear view of how the project is taking shape.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad bg-ivory">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6 order-lg-2" data-aos="fade-left">
+              <div class="img-box r-16x10">
+                <img
+                  src="images/process/process-4.webp"
+                  alt="Quality Checks stage image"
+                  width="1586"
+                  height="992"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <div class="approach-no">04</div>
+              <h2 class="mt-2">
+                <i
+                  class="fa-solid fa-clipboard-check text-gold me-2"
+                  style="font-size: 0.7em"
+                  aria-hidden="true"
+                ></i
+                >Quality Checks
+              </h2>
+              <p class="lead-sm mt-3">
+                Reviewing the completed work with a focus on detail,
+                functionality and finish.
+              </p>
+              <p class="lead-sm">
+                We inspect the work to check that it reflects the agreed plans
+                and project requirements.
+              </p>
+              <p class="lead-sm">
+                This stage gives us an opportunity to identify details that may
+                need attention and address them before handover. Our aim is to
+                ensure the finished space is presented with care.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-16x10">
+                <img
+                  src="images/process/process-5.webp"
+                  alt="Handover stage image"
+                  width="1586"
+                  height="992"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <div class="approach-no">05</div>
+              <h2 class="mt-2">
+                <i
+                  class="fa-solid fa-key text-gold me-2"
+                  style="font-size: 0.7em"
+                  aria-hidden="true"
+                ></i
+                >Handover
+              </h2>
+              <p class="lead-sm mt-3">
+                Completing the project and preparing the space for handover.
+              </p>
+              <p class="lead-sm">
+                Once the final checks are complete, we walk you through the
+                finished work and hand over the space.
+              </p>
+              <p class="lead-sm">
+                Our goal is to deliver an environment that reflects the agreed
+                vision and is ready for you to use and enjoy. It is the final
+                step in turning the initial ideas into a completed space.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FINAL CTA ================= -->
+      <section class="cta-band section-pad">
+        <img
+          src="images/banners/cta-bg.webp"
+          alt="Beautifully finished modern interior"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+        <div class="container" data-aos="fade-up">
+          <h2>Ready to talk about your project?</h2>
+          <p>
+            Have a project in mind? Let&rsquo;s discuss how our experience and
+            expertise can help bring your vision to life.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html#enquiry" class="btn-sp btn-sp-gold"
+              >Get a Consultation <i class="fa-solid fa-arrow-right"></i></a
+            ><a href="contact.html" class="btn-sp btn-sp-ghost">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-4">
+            <a
+              class="brand mb-3"
+              href="index.html"
+              aria-label="Vastu Spaces – home"
+            >
+              <img
+                src="images/logo/logo-mark-light.png"
+                alt=""
+                width="45"
+                height="52"
+              />
+              <span class="brand-text">Vastu Spaces</span>
+            </a>
+            <p>
+              Spaces built on trust, designed for life. Interiors, civil works,
+              plumbing, waterproofing and turnkey solutions, backed by a family
+              legacy that began in 1975.
+            </p>
+            <div class="social-links text-white mt-3">
+              <!-- SOCIAL: replace the # links with real profile URLs -->
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="https://wa.me/910000000000" aria-label="WhatsApp"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="process.html">Our Process</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h4>Services</h4>
+            <ul>
+              <li>
+                <a href="services.html#interior"
+                  >Interior Design &amp; Execution</a
+                >
+              </li>
+              <li><a href="services.html#civil">Civil Works</a></li>
+              <li><a href="services.html#exterior">Exterior Works</a></li>
+              <li><a href="services.html#plumbing">Plumbing Works</a></li>
+              <li><a href="services.html#waterproofing">Waterproofing</a></li>
+              <li>
+                <a href="services.html#painting">Painting &amp; Finishes</a>
+              </li>
+              <li>
+                <a href="services.html#furniture"
+                  >Furniture &amp; Modular Solutions</a
+                >
+              </li>
+              <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-3">
+            <h4>Contact</h4>
+            <ul class="f-contact">
+              <li>
+                <i class="fa-solid fa-location-dot"></i
+                ><span>Your Address Line 1, Your Area, Your City - 000000</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i
+                ><span
+                  ><a href="tel:+910000000000">00000 00000</a>,
+                  <a href="tel:+910000000001">00000 00001</a>,
+                  <a href="tel:+910000000002">00000 00002</a></span
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i
+                ><a href="mailto:info@example.com"
+                  >info@example.com</a
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-globe"></i><span>www.example.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
+        >
+          <span
+            >&copy; <span id="year">2026</span> Vastu Spaces. All
+            rights reserved.</span
+          >
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating buttons -->
+    <a
+      class="float-btn float-wa"
+      href="https://wa.me/910000000000"
+      aria-label="Chat on WhatsApp"
+      target="_blank"
+      rel="noopener"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <button
+      class="float-btn float-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="vendor/aos/aos.js"></script>
+    <script src="vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

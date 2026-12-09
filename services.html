@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Our Services | Vastu Spaces</title>
+    <meta
+      name="description"
+      content="Interior design, civil works, exterior works, plumbing, waterproofing, painting, modular furniture and turnkey solutions from Vastu Spaces."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Our Services | Vastu Spaces"
+    />
+    <meta
+      property="og:description"
+      content="Interior design, civil works, exterior works, plumbing, waterproofing, painting, modular furniture and turnkey solutions from Vastu Spaces."
+    />
+    <meta property="og:site_name" content="Vastu Spaces" />
+    <link rel="icon" type="image/png" href="images/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Libraries (local copies in /vendor so the site works offline) -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="vendor/aos/aos.css" />
+    <link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css" />
+    <!-- Our styles -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+      <div class="container">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Vastu Spaces – home"
+        >
+          <!-- LOGO: replace the two files in images/logo/ to change the logo -->
+          <img
+            class="logo-light"
+            src="images/logo/logo-mark-light.png"
+            alt=""
+            width="45"
+            height="52"
+          />
+          <img
+            class="logo-dark"
+            src="images/logo/logo-mark.png"
+            alt=""
+            width="45"
+            height="52"
+          />
+          <span class="brand-text"
+            >Vastu Spaces<small>Since 1975</small></span
+          >
+        </a>
+        <nav aria-label="Main navigation" class="d-none d-lg-block">
+          <ul class="nav-desktop">
+            <li><a class="nav-link-sp" href="index.html">Home</a></li>
+            <li><a class="nav-link-sp" href="about.html">About Us</a></li>
+            <li class="has-drop">
+              <button
+                class="nav-link-sp drop-toggle active"
+                type="button"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                Services
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+              </button>
+              <ul class="drop-menu">
+                <li><a href="services.html">All Services</a></li>
+                <li>
+                  <a href="services.html#interior"
+                    >Interior Design &amp; Execution</a
+                  >
+                </li>
+                <li><a href="services.html#civil">Civil Works</a></li>
+                <li><a href="services.html#exterior">Exterior Works</a></li>
+                <li><a href="services.html#plumbing">Plumbing Works</a></li>
+                <li><a href="services.html#waterproofing">Waterproofing</a></li>
+                <li>
+                  <a href="services.html#painting">Painting &amp; Finishes</a>
+                </li>
+                <li>
+                  <a href="services.html#furniture"
+                    >Furniture &amp; Modular Solutions</a
+                  >
+                </li>
+                <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+              </ul>
+            </li>
+            <li><a class="nav-link-sp" href="projects.html">Projects</a></li>
+            <li><a class="nav-link-sp" href="process.html">Our Process</a></li>
+            <li><a class="nav-link-sp" href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+        <a
+          href="contact.html#enquiry"
+          class="btn-sp header-cta d-none d-lg-inline-flex"
+          >Get a Consultation</a
+        >
+        <button
+          class="nav-toggle d-lg-none"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ MOBILE OFF-CANVAS MENU ============ -->
+    <div class="nav-overlay" id="navOverlay"></div>
+    <aside
+      class="mobile-nav"
+      id="mobileNav"
+      aria-label="Mobile menu"
+      aria-hidden="true"
+    >
+      <div class="mobile-nav-top">
+        <span class="brand-text">Vastu Spaces</span>
+        <button
+          class="nav-close"
+          id="navClose"
+          type="button"
+          aria-label="Close menu"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li>
+            <button
+              class="sub-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobileServices"
+            >
+              Services
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            <div class="sub-wrap" id="mobileServices">
+              <ul>
+                <li><a href="services.html">All Services</a></li>
+                <li>
+                  <a href="services.html#interior"
+                    >Interior Design &amp; Execution</a
+                  >
+                </li>
+                <li><a href="services.html#civil">Civil Works</a></li>
+                <li><a href="services.html#exterior">Exterior Works</a></li>
+                <li><a href="services.html#plumbing">Plumbing Works</a></li>
+                <li><a href="services.html#waterproofing">Waterproofing</a></li>
+                <li>
+                  <a href="services.html#painting">Painting &amp; Finishes</a>
+                </li>
+                <li>
+                  <a href="services.html#furniture"
+                    >Furniture &amp; Modular Solutions</a
+                  >
+                </li>
+                <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+              </ul>
+            </div>
+          </li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="process.html">Our Process</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-nav-cta">
+        <a href="contact.html#enquiry" class="btn-sp btn-sp-gold"
+          >Get a Consultation</a
+        >
+      </div>
+    </aside>
+
+    <main id="main">
+      <section class="page-hero">
+        <img
+          src="images/banners/services-hero.webp"
+          alt=""
+          role="presentation"
+          width="1600"
+          height="900"
+        />
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Services</span>
+          </nav>
+          <h1 data-aos="fade-up">
+            Complete Solutions. Thoughtfully Delivered.
+          </h1>
+          <p data-aos="fade-up" data-aos-delay="100">
+            Interiors, civil, exterior, plumbing, waterproofing, painting,
+            furniture and turnkey delivery, under one roof.
+          </p>
+        </div>
+      </section>
+
+      <!-- <section class="py-4 bg-white border-bottom">
+        <div class="container">
+          <nav class="chip-nav" aria-label="Service sections">
+            <a href="#interior">Interior Design &amp; Execution</a
+            ><a href="#civil">Civil Works</a
+            ><a href="#exterior">Exterior Works</a
+            ><a href="#plumbing">Plumbing Works</a
+            ><a href="#waterproofing">Waterproofing</a
+            ><a href="#painting">Painting &amp; Finishes</a
+            ><a href="#furniture">Furniture &amp; Modular Solutions</a
+            ><a href="#turnkey">Turnkey Solutions</a>
+          </nav>
+        </div>
+      </section> -->
+      <section class="svc-block" id="interior">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/interior.webp"
+                  alt="Interior Design and Execution – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <span class="svc-num">01</span>
+              <h2>Interior Design &amp; Execution</h2>
+              <p class="intro">
+                Residential and commercial interiors tailored to your style and
+                needs, planned and executed by one team.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Living and dining spaces</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Modular kitchens</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Bedrooms and wardrobes</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>False ceilings and lighting</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Space planning and storage</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Custom furniture</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Premium finishes and d&eacute;cor</span>
+                </li>
+              </ul>
+              <a
+                class="btn-sp mt-4"
+                href="contact.html?service=interior#enquiry"
+                >Enquire About Interior Design
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="civil">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6 order-lg-2" data-aos="fade-left">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/civil.webp"
+                  alt="Civil Works – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0 order-lg-1" data-aos="fade-up">
+              <span class="svc-num">02</span>
+              <h2>Civil Works</h2>
+              <p class="intro">
+                Structural work, renovations and space enhancements carried out
+                by skilled teams with quality materials.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>New construction support</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Renovations and alterations</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Masonry and structural work</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Flooring and tiling</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Space enhancements</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Repairs and maintenance</span>
+                </li>
+              </ul>
+              <a class="btn-sp mt-4" href="contact.html?service=civil#enquiry"
+                >Enquire About Civil Works
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="exterior">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/exterior.webp"
+                  alt="Exterior Works – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <span class="svc-num">03</span>
+              <h2>Exterior Works</h2>
+              <p class="intro">
+                Improvements that refresh how a building looks from the outside
+                and help it stay in good condition.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Exterior fa&ccedil;ade finishes</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Terrace and balcony upgrades</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Exterior improvements</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Building maintenance</span>
+                </li>
+              </ul>
+              <a
+                class="btn-sp mt-4"
+                href="contact.html?service=exterior#enquiry"
+                >Enquire About Exterior Works
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="plumbing">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6 order-lg-2" data-aos="fade-left">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/plumbing.webp"
+                  alt="Plumbing Works – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0 order-lg-1" data-aos="fade-up">
+              <span class="svc-num">04</span>
+              <h2>Plumbing Works</h2>
+              <p class="intro">
+                Our oldest speciality since 1975: expert plumbing solutions
+                built for lasting quality.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Water supply and drainage</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Bathroom and kitchen plumbing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Pipeline installation and repair</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Leak detection and solutions</span>
+                </li>
+              </ul>
+              <a
+                class="btn-sp mt-4"
+                href="contact.html?service=plumbing#enquiry"
+                >Enquire About Plumbing Works
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="waterproofing">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/waterproofing.webp"
+                  alt="Waterproofing – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <span class="svc-num">05</span>
+              <h2>Waterproofing</h2>
+              <p class="intro">
+                Reliable protection for durability and peace of mind, using
+                high-quality materials.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Bathroom waterproofing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Terrace waterproofing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>External wall waterproofing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Long-term protection solutions</span>
+                </li>
+              </ul>
+              <a
+                class="btn-sp mt-4"
+                href="contact.html?service=waterproofing#enquiry"
+                >Enquire About Waterproofing
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="painting">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6 order-lg-2" data-aos="fade-left">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/painting.webp"
+                  alt="Painting and Finishes – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0 order-lg-1" data-aos="fade-up">
+              <span class="svc-num">06</span>
+              <h2>Painting &amp; Finishes</h2>
+              <p class="intro">
+                Premium finishes for beautiful, lasting spaces, inside and out.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Interior painting</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Exterior painting</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Surface finishing</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Premium finishing solutions</span>
+                </li>
+              </ul>
+              <a
+                class="btn-sp mt-4"
+                href="contact.html?service=painting#enquiry"
+                >Enquire About Painting <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="furniture">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6" data-aos="fade-right">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/furniture.webp"
+                  alt="Furniture and Modular Solutions – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0" data-aos="fade-up">
+              <span class="svc-num">07</span>
+              <h2>Furniture &amp; Modular Solutions</h2>
+              <p class="intro">
+                Functional and aesthetic furniture solutions made to suit your
+                space.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Modular kitchens</span>
+                </li>
+                <li><i class="fa-solid fa-check"></i><span>Wardrobes</span></li>
+                <li>
+                  <i class="fa-solid fa-check"></i><span>Custom furniture</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Functional storage solutions</span>
+                </li>
+              </ul>
+              <a
+                class="btn-sp mt-4"
+                href="contact.html?service=furniture#enquiry"
+                >Enquire About Furniture <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="svc-block" id="turnkey">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-12 col-lg-6 order-lg-2" data-aos="fade-left">
+              <div class="img-box r-4x3">
+                <img
+                  src="images/services/turnkey.webp"
+                  alt="Turnkey Solutions – service image"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 min-w-0 order-lg-1" data-aos="fade-up">
+              <span class="svc-num">08</span>
+              <h2>Turnkey Solutions</h2>
+              <p class="intro">
+                Coordinated project delivery from planning through execution and
+                handover, so you deal with one team from start to finish.
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Planning and design coordination</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Civil, plumbing and interior work under one roof</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Regular updates during execution</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i
+                  ><span>Quality checks and final handover</span>
+                </li>
+              </ul>
+              <a class="btn-sp mt-4" href="contact.html?service=turnkey#enquiry"
+                >Enquire About Turnkey Solutions
+                <i class="fa-solid fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FINAL CTA ================= -->
+      <section class="cta-band section-pad">
+        <img
+          src="images/banners/cta-bg.webp"
+          alt="Beautifully finished modern interior"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+        <div class="container" data-aos="fade-up">
+          <h2>Let&rsquo;s Build Beautiful Spaces Together.</h2>
+          <p>
+            Have a project in mind? Let&rsquo;s discuss how our experience and
+            expertise can help bring your vision to life.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html#enquiry" class="btn-sp btn-sp-gold"
+              >Get a Consultation <i class="fa-solid fa-arrow-right"></i></a
+            ><a href="contact.html" class="btn-sp btn-sp-ghost">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-4">
+            <a
+              class="brand mb-3"
+              href="index.html"
+              aria-label="Vastu Spaces – home"
+            >
+              <img
+                src="images/logo/logo-mark-light.png"
+                alt=""
+                width="45"
+                height="52"
+              />
+              <span class="brand-text">Vastu Spaces</span>
+            </a>
+            <p>
+              Spaces built on trust, designed for life. Interiors, civil works,
+              plumbing, waterproofing and turnkey solutions, backed by a family
+              legacy that began in 1975.
+            </p>
+            <div class="social-links text-white mt-3">
+              <!-- SOCIAL: replace the # links with real profile URLs -->
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="https://wa.me/910000000000" aria-label="WhatsApp"
+                ><i class="fa-brands fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="process.html">Our Process</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h4>Services</h4>
+            <ul>
+              <li>
+                <a href="services.html#interior"
+                  >Interior Design &amp; Execution</a
+                >
+              </li>
+              <li><a href="services.html#civil">Civil Works</a></li>
+              <li><a href="services.html#exterior">Exterior Works</a></li>
+              <li><a href="services.html#plumbing">Plumbing Works</a></li>
+              <li><a href="services.html#waterproofing">Waterproofing</a></li>
+              <li>
+                <a href="services.html#painting">Painting &amp; Finishes</a>
+              </li>
+              <li>
+                <a href="services.html#furniture"
+                  >Furniture &amp; Modular Solutions</a
+                >
+              </li>
+              <li><a href="services.html#turnkey">Turnkey Solutions</a></li>
+            </ul>
+          </div>
+          <div class="col-12 col-lg-3">
+            <h4>Contact</h4>
+            <ul class="f-contact">
+              <li>
+                <i class="fa-solid fa-location-dot"></i
+                ><span>Your Address Line 1, Your Area, Your City - 000000</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i
+                ><span
+                  ><a href="tel:+910000000000">00000 00000</a>,
+                  <a href="tel:+910000000001">00000 00001</a>,
+                  <a href="tel:+910000000002">00000 00002</a></span
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i
+                ><a href="mailto:info@example.com"
+                  >info@example.com</a
+                >
+              </li>
+              <li>
+                <i class="fa-solid fa-globe"></i><span>www.example.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"
+        >
+          <span
+            >&copy; <span id="year">2026</span> Vastu Spaces. All
+            rights reserved.</span
+          >
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating buttons -->
+    <a
+      class="float-btn float-wa"
+      href="https://wa.me/910000000000"
+      aria-label="Chat on WhatsApp"
+      target="_blank"
+      rel="noopener"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <button
+      class="float-btn float-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="vendor/aos/aos.js"></script>
+    <script src="vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
